@@ -1,6 +1,6 @@
 # dsh-chime-scheduler
 
-DeepSeek Harness plugin for [Chime Scheduler](https://schedule.getchime.co): write, schedule, publish, edit and delete LinkedIn posts on your own profile from the agent, with images, video and a first comment. Free.
+DeepSeek Harness plugin for [Chime Scheduler](https://schedule.getchime.co): write, schedule, publish, edit and delete LinkedIn posts on your own profile from the agent, with images and video. Free.
 
 It registers Chime Scheduler's hosted MCP server (`https://schedule.getchime.co/mcp`, Streamable HTTP, OAuth with dynamic client registration) with DeepSeek Harness's MCP manager and adds a **Chime Scheduler account** section to the Plugins page. There is no API key: you connect from the Plugins page and sign in with LinkedIn in your browser.
 
