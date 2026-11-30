@@ -71,9 +71,9 @@ The server provides these tools at run time.
 | `get_status` | Read | No | Whether LinkedIn is connected and when the login expires, your time zone and local time, scheduled posts and drafts, posts that need attention, and recent live links. |
 | `list_posts` | Read | No | Lists posts with status, local time and the start of the text. |
 | `list_uploads` | Read | No | Lists recent uploads with file names, kind and size. |
-| `schedule_post` | Write | Yes | Schedules a post for a time on your clock, or saves a draft, with an optional first comment and images or video. |
+| `schedule_post` | Write | Yes | Schedules a post for a time on your clock, or saves a draft, with optional images or video. |
 | `post_now` | Write | Yes | Publishes a post on LinkedIn right away and returns the live link. |
-| `edit_post` | Write | Yes | Changes the text, first comment, time or media of a post that has not gone out yet. |
+| `edit_post` | Write | Yes | Changes the text, time or media of a post that has not gone out yet. |
 | `cancel_post` | Write | Yes | Cancels a scheduled or held post or deletes a draft. Deletes a post already live on LinkedIn only after you confirm. |
 | `get_upload_link` | Write | Yes | Creates a private, single-use upload link for up to 9 images or one MP4 video. |
 
@@ -86,7 +86,7 @@ carousels, and the LinkedIn login lasts 60 days before you reconnect.
   `mcp.json`, one skill and this README. It contains no code that runs on your machine, starts no
   local process, reads no files outside its own folder, and sends no telemetry of its own.
 - **Network.** Every tool call goes to Chime Scheduler at `https://schedule.getchime.co`, run by
-  Wednesday Solutions, Inc. The post text, times, first comments and files you upload are sent
+  Wednesday Solutions, Inc. The post text, times and files you upload are sent
   there so they can be published.
 - **Sign-in.** You sign in with LinkedIn in your browser through Chime Scheduler's OAuth server
   (`https://schedule.getchime.co`). Hermes stores the resulting token under its own MCP token store.
