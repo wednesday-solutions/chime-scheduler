@@ -17,7 +17,7 @@ MCP settings and sign in with LinkedIn. Do not try to sign in for them.
 
 - "Post this on LinkedIn", "schedule this for Tuesday at 9am", "save it as a draft".
 - "What do I have scheduled this week?", "did my post go out?"
-- "Move my hello post to Friday", "change the first comment", "cancel the Monday post".
+- "Move my hello post to Friday", "cancel the Monday post".
 - "Add these photos" or "add a video" to a post.
 
 ## Times
@@ -46,7 +46,7 @@ MCP settings and sign in with LinkedIn. Do not try to sign in for them.
 
 ## Changing and cancelling
 
-- `edit_post` changes the text, first comment, time or media of a post that has not gone out yet.
+- `edit_post` changes the text, time or media of a post that has not gone out yet.
   Repeat the new time line back.
 - `cancel_post` cancels a scheduled or held post, or deletes a draft. Confirm which post (by time
   and the start of its text) before cancelling. Called on a post that is already live on LinkedIn, it
