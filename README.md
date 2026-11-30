@@ -31,7 +31,6 @@ media scheduler for planning posts and keeping a content calendar without anothe
 
 - Schedule LinkedIn posts for later, or save them as drafts.
 - Publish to LinkedIn right now and get the live post link back.
-- Add a first comment, such as a link, a few seconds after the post goes live.
 - Post images (up to 9) or one MP4 video through a private, single-use upload link.
 - See scheduled, draft and published posts; reschedule, edit or cancel anything that has not gone
   out yet.
@@ -123,10 +122,10 @@ discovers the OAuth settings from the server and opens the LinkedIn sign-in.
 | Tool | Read or write | What it does |
 |---|---|---|
 | `get_status` | Read | Whether LinkedIn is connected and when the login expires, your time zone and local time, counts of scheduled posts and drafts, posts that need attention, and recent posts with live links. |
-| `schedule_post` | Write | Schedules a post for a time on your clock, or saves it as a draft, with an optional first comment and images or video. |
+| `schedule_post` | Write | Schedules a post for a time on your clock, or saves it as a draft, with optional images or video. |
 | `post_now` | Write | Publishes a post right away and returns the live link, or posts a held or failed post now. |
 | `list_posts` | Read | Lists posts with status, local time and the start of the text. |
-| `edit_post` | Write | Changes the text, first comment, time or media of a post that has not been published yet. |
+| `edit_post` | Write | Changes the text, time or media of a post that has not been published yet. |
 | `cancel_post` | Write | Cancels a scheduled or held post or deletes a draft. Deletes a post already live on LinkedIn only after you confirm. |
 | `get_upload_link` | Write | Creates a private, single-use upload link for up to 9 images (JPG, PNG or GIF, 8 MB each) or one MP4 video (50 MB). |
 | `list_uploads` | Read | Lists recent uploads with file names, kind and size. |
