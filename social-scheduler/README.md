@@ -41,6 +41,7 @@ no free plan.
 - Up to 4 images, a GIF, or one video up to 140 seconds
 - Polls with 2 to 4 options, open from 5 minutes to 7 days
 - Choose who can reply: everyone, people you follow, or people you mention
+- Connect more than one X account (X's rules keep the same post off two accounts)
 
 **YouTube**
 - Upload a video; upright or square video under 3 minutes becomes a Short
@@ -95,6 +96,12 @@ no free plan.
 - Lemmy text, link and image posts to any community on any server
 - Delete when you ask (Claude checks with you first)
 
+## One account, every network
+
+Connect as many networks as you like, and several accounts on each: two LinkedIn profiles, a few
+X handles, every Google Business location, any Slack or Discord channel. Schedule one post to all
+of them in a single message, and Claude asks where it should go when it isn't clear.
+
 ## Your posts: a free web app
 
 Everything you schedule in Claude is also on **Your posts** at schedule.getchime.co:
@@ -121,7 +128,8 @@ Everything you schedule in Claude is also on **Your posts** at schedule.getchime
 
 Founders, consultants, creators, personal branding coaches and social media agencies who already
 write with Claude and want posts to go out without copying them into another tool. Post to your
-profiles, channels, communities and business locations.
+profiles, channels, communities and business locations, and connect several accounts on the same
+network: Claude asks which one each post goes to.
 
 ## How it works
 
