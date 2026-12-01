@@ -1,0 +1,42 @@
+{
+  "name": "chime-social-scheduler",
+  "displayName": "Chime: LinkedIn & X Scheduler | Social Media Scheduler",
+  "version": "2.0.0",
+  "description": "LinkedIn post scheduler and social media scheduler for Claude. Schedule and publish posts to LinkedIn, X, YouTube, Google Business Profile, Bluesky, Mastodon and more from the chat: say when a post should go out in your own words and the exact local time is echoed back. Plan a content calendar, add images and video, edit or cancel posts before they go out. Free forever, except X, which uses prepaid credits.",
+  "author": {
+    "name": "Wednesday Solutions",
+    "email": "support@getchime.co",
+    "url": "https://www.wednesday.is"
+  },
+  "homepage": "https://schedule.getchime.co/?utm_source=claude_plugin&utm_medium=directory&utm_campaign=social_scheduler",
+  "repository": "https://github.com/wednesday-solutions/chime-scheduler",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "linkedin scheduler",
+    "linkedin post scheduler",
+    "schedule linkedin posts",
+    "social media scheduler",
+    "x scheduler",
+    "twitter scheduler",
+    "schedule tweets",
+    "youtube scheduler",
+    "bluesky scheduler",
+    "mastodon scheduler",
+    "google business profile posts",
+    "content calendar",
+    "post scheduler",
+    "schedule social media posts",
+    "personal branding"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "chime-scheduler": {
+      "type": "http",
+      "url": "https://schedule.getchime.co/mcp"
+    }
+  },
+  "privacyPolicyUrl": "https://schedule.getchime.co/privacy",
+  "supportUrl": "https://schedule.getchime.co/help",
+  "termsOfServiceUrl": "https://schedule.getchime.co/terms",
+  "documentationUrl": "https://github.com/wednesday-solutions/chime-scheduler/tree/main/social-scheduler#readme"
+}
