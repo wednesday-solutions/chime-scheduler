@@ -138,6 +138,24 @@ This plugin connects Claude to Chime Scheduler's hosted MCP server at
 first time you post to a network, Claude gives you a link to sign in to it. Posts only ever go to
 your own profiles and channels.
 
+## Your data
+
+Chime only sees what you ask Claude to post. The post text, its time and any files you upload go to
+Chime Scheduler's server, which publishes them to the networks you chose at that time. Chime keeps
+your sign-ins to those networks so it can post for you, and never reads your chats or your Claude
+memory. Remove a network at any time from your Account page, or ask for all your data to be deleted.
+Details are in the privacy policy below.
+
+## If something goes wrong
+
+- **Claude can't find Chime's tools:** make sure Chime Scheduler is connected in Claude's
+  connector settings, then start a new chat.
+- **A post is held:** a network login expired or the network refused the post. Ask Claude "what
+  needs attention?" and it gives you the reason and a reconnect link. Held posts never go out on their own.
+- **Wrong time:** every reply repeats the exact local time. Say "move it to 10am" to fix it, or
+  "set my time zone to London".
+- **Still stuck:** email support@getchime.co or see https://schedule.getchime.co/help.
+
 ## Support
 
 - Website: https://schedule.getchime.co

@@ -9,9 +9,6 @@ Every tool named below comes from Chime Scheduler's hosted MCP server, `https://
 which this plugin adds as `chime-scheduler`. Posts go only to the signed-in user's own profiles
 and channels, never to anyone else's account.
 
-The server's own instructions and each reply are the source of truth for network rules (for
-example TikTok's privacy question or X credits). Follow them over anything here.
-
 If the tools are missing or a call says the user is not signed in, tell the user to connect the
 `chime-scheduler` server and sign in. Do not try to sign in for them.
 
