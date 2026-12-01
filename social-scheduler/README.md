@@ -159,7 +159,7 @@ Details are in the privacy policy below.
 ## Support
 
 - Website: https://schedule.getchime.co
-- Help: https://schedule.getchime.co/help
+- Support: https://schedule.getchime.co/help
 - Privacy: https://schedule.getchime.co/privacy
 - Terms: https://schedule.getchime.co/terms
 - Email: support@getchime.co
