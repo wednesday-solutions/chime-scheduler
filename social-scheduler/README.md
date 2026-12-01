@@ -154,7 +154,7 @@ Details are in the privacy policy below.
   needs attention?" and it gives you the reason and a reconnect link. Held posts never go out on their own.
 - **Wrong time:** every reply repeats the exact local time. Say "move it to 10am" to fix it, or
   "set my time zone to London".
-- **Still stuck:** email support@getchime.co or see https://schedule.getchime.co/help.
+- **Still stuck:** email support@getchime.co, or open the help page linked under Support below
 
 ## Support
 
