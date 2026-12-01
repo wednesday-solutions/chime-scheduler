@@ -1,7 +1,7 @@
 {
   "name": "chime-social-scheduler",
   "displayName": "Chime: LinkedIn & X Scheduler | Social Media Scheduler",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "The free social media scheduler that lives in Claude. Schedule and publish posts to LinkedIn, X, YouTube, Google Business Profile, Bluesky, Mastodon, WordPress, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy: threads, polls, images, video, Shorts, offers and events. A free web app shows your posts on a calendar with per-post stats. Free forever except X (5 cents a post).",
   "author": {
     "name": "Wednesday Solutions",
