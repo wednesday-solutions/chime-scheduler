@@ -1,7 +1,7 @@
 {
   "name": "chime-scheduler",
-  "version": "1.1.0",
-  "description": "LinkedIn post scheduler for Gemini CLI: write, schedule, publish and delete LinkedIn posts from your chat, plan a week of content, with images and video. Uses Chime Scheduler's hosted MCP server.",
+  "version": "1.2.0",
+  "description": "Free social media scheduler for Gemini CLI: schedule and publish to LinkedIn, X, YouTube, Bluesky, Mastodon and 9 more networks from your chat. Uses Chime Scheduler's hosted MCP server. Free forever except X (5 cents a post).",
   "mcpServers": {
     "chime-scheduler": {
       "httpUrl": "https://schedule.getchime.co/mcp"
