@@ -1,7 +1,7 @@
 {
   "name": "chime-scheduler",
   "version": "1.3.0",
-  "description": "Free social media scheduler for Cursor: write a post with your AI, say when, and Chime Scheduler publishes it to LinkedIn, X, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr or Lemmy at that time in your time zone. Threads, polls, Pins, images, video and Shorts, a free content calendar with per-post stats, several accounts per network. A social media planner and free Buffer and Hootsuite alternative for founders, agencies and creators. Free forever on every network except X (5 cents a post, 75 cents with a link). Pinterest needs a business account.",
+  "description": "Free social media scheduler for Cursor: write a post with your AI, say when, and Chime Scheduler publishes it to LinkedIn, X, Facebook Pages, Instagram, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr or Lemmy at that time in your time zone. Threads, polls, Pins, Reels, Stories, carousels, images, video and Shorts, a free content calendar with per-post stats, several accounts per network. A social media planner and free Buffer and Hootsuite alternative for founders, agencies and creators. Free forever on every network except X (5 cents a post, 75 cents with a link). Facebook means Pages; Pinterest needs a business account.",
   "author": {
     "name": "Wednesday Solutions",
     "email": "support@getchime.co"
