@@ -4,7 +4,7 @@
 
 Write a post in ChatGPT, Claude, Cursor or any AI app that supports MCP, and say "Tuesday at 9am". It goes out on time, with your computer off. You see the exact time in your time zone first, so you catch a mistake before anything goes live.
 
-Post to 15 networks: LinkedIn, X, YouTube, Pinterest (business accounts), Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy.
+Post to 20 networks: LinkedIn, X, Instagram (professional accounts), TikTok, Facebook Pages, Threads, YouTube, Pinterest (business accounts), Google Business Profile, Bluesky, Mastodon, WordPress, Ghost, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy.
 
 Use it as your LinkedIn scheduler, social media planner, social media manager and content calendar. A free Buffer and Hootsuite alternative for founders, agencies and creators.
 
@@ -22,7 +22,7 @@ What 1 user and 5 channels cost each month, billed monthly.
 |---|---|---|---|---|---|
 | Price, 5 channels a month | **$0** | $30 | $29 | $25 | $99 |
 | Free plan | Every feature | 3 channels | Trial only | Trial only | Trial only |
-| Networks | 15 | 12 | 30 | 8 | 9 |
+| Networks | 20 | 12 | 30 | 8 | 9 |
 | Schedule from ChatGPT or Claude | Yes | Yes | Yes | No | ChatGPT only, mostly read-only |
 | Posting to X | 5¢ a post | Included | Included | Not supported | Included |
 
@@ -34,12 +34,17 @@ List prices from each vendor's pricing page, checked 11 Dec 2026; other rows che
 |---|---|
 | LinkedIn | Text posts up to 3,000 characters, images with alt text, video, link previews; delete a live post (you are asked first) |
 | X (Twitter) | Posts and threads, up to 4 images, a GIF or a video, polls, who can reply; several accounts |
+| Instagram | Photos, carousels, Reels and Stories; professional accounts only |
+| TikTok | Videos, and photo posts of up to 35 pictures; comments, duets and stitches on or off |
+| Facebook Pages | Posts with photos or a video, Reels, Stories and a first comment |
+| Threads | Posts and threads, photos and videos, polls, topics, who can reply |
 | YouTube | Videos and Shorts, title, public, unlisted or private, publish time |
 | Pinterest | Image, carousel and video Pins with a title, link and alt text, on the board and section you pick; business accounts only |
 | Google Business Profile | Updates, events and offers with buttons; every verified location is its own channel |
 | Bluesky | Posts and threads, images with alt text, video, link cards, reply and quote controls |
 | Mastodon | Posts and threads, content warnings, polls, visibility, edit a live post |
 | WordPress | Blog posts with title, excerpt, images, categories and tags, publish at a set time or as a draft |
+| Ghost | Posts with tags and a feature image, on your blog, as a newsletter, or both |
 | Hashnode | Articles with cover image and tags (Pro blogs) |
 | Dev.to | Markdown articles with tags and a series, canonical links for cross-posts |
 | Slack and Discord | Messages to channels at a set time, images, Discord polls |
@@ -69,6 +74,7 @@ Free on every network except X. Connect several accounts on most networks and se
 - "Schedule this for Tuesday at 9am on LinkedIn and X"
 - "Plan my posts for next week: one a day at 8:30"
 - "Turn this into a thread on X and Bluesky"
+- "Post this video to TikTok and Instagram on Friday at 6pm"
 - "Pin this photo to my Recipes board on Friday"
 - "Upload a video and post it to YouTube as a Short on Friday"
 - "What do I have scheduled this week?"
@@ -167,7 +173,7 @@ Use the server URL `https://schedule.getchime.co/mcp` with the Streamable HTTP t
 ## Frequently asked questions
 
 **What is the best free social media scheduler?**
-Chime Scheduler. It posts to 15 networks from ChatGPT, Claude and any AI that supports MCP, with no channel limit and no trial clock. Only X costs money, because X charges apps for every post.
+Chime Scheduler. It posts to 20 networks from ChatGPT, Claude and any AI that supports MCP, with no channel limit and no trial clock. Only X costs money, because X charges apps for every post.
 
 **Is Chime Scheduler really free?**
 Yes. Every network except X is free forever, with no channel limit and no monthly post cap.
@@ -179,7 +185,10 @@ X charges apps for every post, so X posts cost 5¢, or 75¢ with a link, from pr
 Yes. Chime Scheduler works in both, and in any other AI app that supports MCP.
 
 **Which networks does it post to?**
-LinkedIn, X, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy. Pinterest works with business accounts.
+LinkedIn, X, Instagram, TikTok, Facebook Pages, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Ghost, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr and Lemmy. Pinterest works with business accounts, and Instagram with professional accounts.
+
+**Is there a free TikTok scheduler for ChatGPT and Claude?**
+Yes. Chime AI Scheduler schedules TikTok videos and photo posts from ChatGPT, Claude or any AI app that supports MCP, at no charge.
 
 **Do I need a paid ChatGPT or Claude plan?**
 No. It works on any plan that can use the ChatGPT Plugins or Claude Connectors directory.
